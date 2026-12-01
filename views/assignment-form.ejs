@@ -10,6 +10,8 @@
     <% } %>
 
     <form action="<%= formAction %>" method="post">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+
       <div class="mb-3">
         <label class="form-label" for="title">Assignment title</label>
         <input class="form-control" id="title" name="title" type="text"
